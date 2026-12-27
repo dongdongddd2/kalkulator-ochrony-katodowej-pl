@@ -1,0 +1,7 @@
+# Kalkulator Ochrony Katodowej i Anod Protektorowych — Bałtyk Offshore Wind, Stocznie (IMPA 67), Porty & Gazociągi (CathPro)
+
+- Kalkulator Live: https://dongdongddd2.github.io/kalkulator-ochrony-katodowej-pl/
+- Normy: DNV-RP-B401, PN-EN 12496, PN-EN 12954, PN-EN ISO 15589, ASTM B843, ASTM B418, IMPA 67
+- Zakres DNV TAS0000505: Obejmuje wyłącznie materiał stopu HYAL Al-Zn-In (covers HYAL alloy material only — https://approvalfinder.dnv.com/api/approval/document?id=TAS0000505).
+- Katalog Produktów: https://www.cathprocp.com/products.html
+- Bezpośredni WhatsApp Odlewni: https://wa.me/8615978781890

@@ -1,0 +1,96 @@
+{
+  "tool": "Kalkulator Ochrony Katodowej i Anod Galwanicznych — Bałtyk Offshore Wind, Stocznie (IMPA 67), Porty & Gazociągi",
+  "language": "pl",
+  "standards": [
+    "DNV-RP-B401",
+    "PN-EN 12496",
+    "PN-EN 12954",
+    "PN-EN ISO 15589-1/-2",
+    "ASTM B843",
+    "ASTM B418",
+    "IMPA 67"
+  ],
+  "dnv_scope_notice": "Świadectwo uznania typu DNV TAS0000505 obejmuje wyłącznie materiał stopu protektorowego HYAL Al-Zn-In (covers HYAL alloy material only); docelowa geometria anody oraz montaż podlegają odrębnej ocenie.",
+  "dnv_verify_url": "https://approvalfinder.dnv.com/api/approval/document?id=TAS0000505",
+  "packing_basis": "Skrzynie eksportowe ze sklejki niewymagającej fumigacji (<= 1 500 kg brutto/skrzynia)",
+  "models": [
+    {
+      "sku": "CP-AS-291",
+      "cat": "WIND",
+      "name": "Ciężka anoda aluminiowa HYAL Stand-Off dla morskich farm wiatrowych na Bałtyku (Monopile / Jacket, DNV-RP-B401)",
+      "role": "Manufacturer (Bezpośrednia Odlewnia)",
+      "dims": "2500 × (225+265) × 235 mm",
+      "gross_kg": 318.0,
+      "kah": 599.0,
+      "L_m": 2.5,
+      "r_m": 0.14,
+      "dv": 0.25,
+      "url": "https://www.cathprocp.com/models/a1td-1-standoff-offshore-aluminum-anode.html"
+    },
+    {
+      "sku": "CP-AS-114",
+      "cat": "PORT",
+      "name": "Anoda protektorowa HYAL Stand-Off dla nabrzeży portowych i ścianek szczelnych (Gdańsk / Gdynia / Świnoujście, PN-EN 12496)",
+      "role": "Manufacturer (Bezpośrednia Odlewnia)",
+      "dims": "1500 × (148+178) × 170 mm",
+      "gross_kg": 121.0,
+      "kah": 228.0,
+      "L_m": 1.5,
+      "r_m": 0.104,
+      "dv": 0.25,
+      "url": "https://www.cathprocp.com/aluminum-sacrificial-anodes.html"
+    },
+    {
+      "sku": "AL16-003",
+      "cat": "SHIP",
+      "name": "Anoda kadłubowa i balastowa HYAL bez kadmu do dokowania statków (IMPA 67 / IMO IHM)",
+      "role": "Manufacturer (Bezpośrednia Odlewnia)",
+      "dims": "800 × 140 × 65 mm (łapy do wspawania)",
+      "gross_kg": 17.8,
+      "kah": 32.0,
+      "L_m": 0.8,
+      "r_m": 0.068,
+      "dv": 0.25,
+      "url": "https://www.cathprocp.com/models/al16-003-hull-flush-aluminum-anode.html"
+    },
+    {
+      "sku": "ZHS-42",
+      "cat": "SHIP",
+      "name": "Anoda cynkowa okrętowa ASTM B418 Typ I / MIL-DTL-18001L (Stocznie Remontowe Bałtyk)",
+      "role": "Manufacturer (Bezpośrednia Odlewnia)",
+      "dims": "305 × 152 × 64 mm",
+      "gross_kg": 19.72,
+      "kah": 14.51,
+      "L_m": 0.305,
+      "r_m": 0.062,
+      "dv": 0.2,
+      "url": "https://www.cathprocp.com/zinc-sacrificial-anodes.html"
+    },
+    {
+      "sku": "PKG-HP-32D5",
+      "cat": "PIPE",
+      "name": "Pakietowana anoda magnezowa wysokopotencjałowa 32 lb (zasypka 75/20/5 ASTM B843 M1C)",
+      "role": "Manufacturer (Bezpośrednia Odlewnia)",
+      "dims": "750 × Ø210 mm w worku bawełnianym",
+      "gross_kg": 33.6,
+      "kah": 15.95,
+      "L_m": 0.75,
+      "r_m": 0.105,
+      "dv": 0.9,
+      "url": "https://www.cathprocp.com/prepackaged-magnesium-anodes.html"
+    },
+    {
+      "sku": "ZR-PLS-15.9x22.2",
+      "cat": "AC",
+      "name": "Taśma cynkowa ASTM B418 Typ II (99,99%) do odprowadzania prądów indukowanych AC na gazociągach (152 m)",
+      "role": "Manufacturer (Odlewnia i Tłocznia)",
+      "dims": "15,9 × 22,2 mm przekrój rombowy (zwój 152 m)",
+      "gross_kg": 231.0,
+      "kah": 151.0,
+      "L_m": 152.0,
+      "r_m": 0.01,
+      "dv": 0.2,
+      "url": "https://www.cathprocp.com/zinc_ribbon_anodes/zinc.html"
+    }
+  ]
+}
